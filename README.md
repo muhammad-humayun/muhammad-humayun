@@ -98,7 +98,7 @@ My foundation is in **Python, data analysis and machine learning**, which is why
 </tr>
 <tr>
 <td align="center">⏳</td>
-<td><b>Google Data Analytics</b> · Coursera <sub>(in progress)</sub></td>
+<td><b>AI for Everyone</b> · Coursera <sub>(in progress)</sub></td>
 </tr>
 </table>
 
